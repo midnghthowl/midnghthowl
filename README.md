@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Seishiro 
 
-<!--
-**midnghthowl/midnghthowl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML and Software Engineer**
 
-Here are some ideas to get you started:
+Passionate about Machine Learning, Deep Learning, and Generative AI. I also enjoy exploring new technologies, solving complex problems, and turning ideas into practical applications. Constantly learning, experimenting, and building to deepen my understanding of AI and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+**Programming Languages**
+
+![Languages](https://skillicons.dev/icons?i=python,typescript,javascript)
+
+**Frameworks & Libraries**
+
+![Frameworks](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,react,nextjs,tailwind,nodejs,fastapi,express)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=postgres,mysql,mongodb)
+
+**Deployment & Development Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vercel)
